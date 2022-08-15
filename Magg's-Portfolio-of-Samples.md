@@ -1,3 +1,12 @@
-# The very beginning
-## The sub beginning
+# The Start
+## The beginning of the start
 Alright! Let's see what we have.
+
+| S/N | Scenarios | Build up | How it ended |
+--- | --- | --- | ---
+| 1 | Finessing the bank | Dress up & makeup | Slept off |
+| 2 | Running the city | Dress up & makeup | Fainted 
+| 3 | Finding rich sugar daddy | Dress up & makeup | Wig got stolen
+
+***
+Therefore
