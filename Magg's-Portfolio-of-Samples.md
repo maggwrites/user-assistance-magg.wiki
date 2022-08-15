@@ -15,3 +15,5 @@ Therefore, below is a descriptive image of a minimum viable product.
 
 You can send in your questions and/or suggestions via this email address:
 [prettymagg007@gmail.com](mailto:prettymagg007@gmail.com)
+
+You can [contact me](mailto:prettymagg007@gmail.com) for any questions or feedback.
