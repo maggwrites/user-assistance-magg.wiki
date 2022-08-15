@@ -1,3 +1,12 @@
+Table of contents
+1. [Title](The-Start)
+2. [The beginning of the start](The-beginning-of-the-start)
+3. [Lagos Big Girl Table of Plans](Alright!-Let's-see-what-we-have)
+4. [Illustrative Photo](Therefore,-below-is-a-descriptive-image-of-a-minimum-viable-product.)
+5. [Contact Details](You-can-send-in-your-questions)
+
+
+
 # The Start
 ## The beginning of the start
 Alright! Let's see what we have.
