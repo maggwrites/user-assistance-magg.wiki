@@ -12,3 +12,6 @@ Alright! Let's see what we have.
 Therefore, below is a descriptive image of a minimum viable product.
 
 ![Minimum viable product](https://github.com/maggwrites/user-assistance-magg/blob/main/mvp.png)
+
+You can send in your questions and/or suggestions via this email address:
+[prettymagg007@gmail.com](mailto:prettymagg007@gmail.com)
