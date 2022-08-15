@@ -9,4 +9,6 @@ Alright! Let's see what we have.
 | 3 | Finding rich sugar daddy | Dress up & makeup | Wig got stolen
 
 ***
-Therefore
+Therefore, below is a descriptive image of a minimum viable product.
+
+![Minimum viable product](https://github.com/maggwrites/user-assistance-magg/blob/main/mvp.png)
